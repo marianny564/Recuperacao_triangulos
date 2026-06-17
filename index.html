@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triângulos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">▲</span>
+                <h1>Triângulos</h1>
+            </div>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Pesquisar...">
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="#introducao">Início</a>
+            <a href="#lados" class="active">Classificação por Lados</a>
+            <a href="#angulos">Classificação por Ângulos</a>
+            <a href="#formulas">Fórmulas Básicas</a>
+            <a href="#pitagoras">Teorema de Pitágoras</a>
+            <a href="#curiosidades">Curiosidades</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <main id="introducao" class="layout-grid content-container">
+            <div class="main-content-block">
+                <div class="section-tag">GEOMETRIA PLANA · POLÍGONO DE 3 LADOS</div>
+                <h2 class="main-title">Triângulo</h2>
+                <p class="main-subtitle">
+                    Um <strong>triângulo</strong> é um polígono convexo de três lados, três vértices e três ângulos internos. É a figura plana mais simples que delimita uma área, e serve de base para toda a geometria e trigonometria.
+                </p>
+                <p class="main-subtitle">
+                    A soma dos ângulos internos de qualquer triângulo é sempre igual a <span class="highlight-box">180°</span>. Essa propriedade fundamental é a base de inúmeras demonstrações em matemática.
+                </p>
+                
+                <div class="tag-container">
+                    <span class="tag">3 lados</span>
+                    <span class="tag">3 vértices</span>
+                    <span class="tag">3 ângulos internos</span>
+                    <span class="tag">Soma = 180°</span>
+                </div>
+            </div>
+
+            <aside class="sidebar-card">
+                <h3>Fatos Rápidos</h3>
+                <div class="info-row">
+                    <span class="info-label">Lados</span>
+                    <span class="info-value">3</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Vértices</span>
+                    <span class="info-value">3</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Ângulos internos</span>
+                    <span class="info-value">3</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Soma dos ângulos</span>
+                    <span class="info-value">180°</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Diagonal interna</span>
+                    <span class="info-value">0</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Polígono</span>
+                    <span class="info-value">Convexo</span>
+                </div>
+            </aside>
+        </main>
+
+        <section id="lados" class="section-divider content-container">
+            <span class="section-tag">SEÇÃO 01</span>
+            <h2 class="main-title">Classificação por Lados</h2>
+            <p class="main-subtitle">
+                Os triângulos podem ser classificados de acordo com o comprimento de seus lados. Essa classificação leva em conta quantos lados possuem a mesma medida.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">01</span>
+                        <span class="card-badge bg-gold">3 lados iguais</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="50,15 15,80 85,80" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <text x="29" y="52" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="67" y="52" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="48" y="88" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Equilátero</h4>
+                    <ul class="card-list">
+                        <li>Todos os três lados têm o mesmo comprimento (a = b = c)</li>
+                        <li>Todos os três ângulos internos medem 60°</li>
+                        <li>Possui três eixos de simetria</li>
+                        <li>É simultaneamente isósceles</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">02</span>
+                        <span class="card-badge bg-gold">2 lados iguais</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="50,10 20,80 80,80" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <text x="31" y="48" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="65" y="48" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="48" y="88" font-size="6.5" font-family="monospace" fill="#3C352D">b</text>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Isósceles</h4>
+                    <ul class="card-list">
+                        <li>Dois lados possuem o mesmo comprimento (a = b ≠ c)</li>
+                        <li>Os ângulos opostos aos lados iguais são congruentes</li>
+                        <li>Possui um eixo de simetria</li>
+                        <li>A altura relativa à base é também mediana e bissetriz</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">03</span>
+                        <span class="card-badge bg-gold">3 lados diferentes</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="32,22 20,80 85,80" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <text x="22" y="53" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="56" y="48" font-size="6.5" font-family="monospace" fill="#3C352D">c</text>
+                            <text x="50" y="88" font-size="6.5" font-family="monospace" fill="#3C352D">b</text>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Escaleno</h4>
+                    <ul class="card-list">
+                        <li>Todos os três lados possuem comprimentos distintos (a ≠ b ≠ c)</li>
+                        <li>Todos os três ângulos internos são diferentes entre si</li>
+                        <li>Não possui eixo de simetria</li>
+                        <li>Forma mais geral de triângulo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="angulos" class="section-divider content-container">
+            <span class="section-tag">SEÇÃO 02</span>
+            <h2 class="main-title">Classificação por Ângulos</h2>
+            <p class="main-subtitle">
+                A segunda forma de classificar triângulos é pela medida de seus ângulos internos, analisando se todos são agudos, se há um ângulo reto ou um ângulo obtuso.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">04</span>
+                        <span class="card-badge bg-orange">todos &lt; 90°</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="50,15 20,75 80,75" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <text x="47" y="27" font-size="6.5" font-family="Georgia" font-style="italic" fill="#3C352D">α</text>
+                            <text x="27" y="71" font-size="6.5" font-family="Georgia" font-style="italic" fill="#3C352D">β</text>
+                            <text x="68" y="71" font-size="6.5" font-family="Georgia" font-style="italic" fill="#3C352D">γ</text>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Acutângulo</h4>
+                    <ul class="card-list">
+                        <li>Todos os três ângulos internos são agudos (menores que 90°)</li>
+                        <li>O ortocentro fica no interior do triângulo</li>
+                        <li>O circuncentro fica no interior do triângulo</li>
+                        <li>Inclui o triângulo equilátero como caso particular</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">05</span>
+                        <span class="card-badge bg-orange">um = 90°</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="25,15 25,80 80,80" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <path d="M 25 73 L 32 73 L 32 80" fill="none" stroke="#3C352D" stroke-width="0.8"/>
+                            <circle cx="28.5" cy="76.5" r="1" fill="#3C352D"/>
+                            <text x="18" y="51" font-size="6.5" font-family="monospace" fill="#3C352D">a</text>
+                            <text x="50" y="88" font-size="6.5" font-family="monospace" fill="#3C352D">b</text>
+                            <text x="54" y="46" font-size="6.5" font-family="monospace" fill="#3C352D">c</text>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Retângulo</h4>
+                    <ul class="card-list">
+                        <li>Possui exatamente um ângulo reto (90°)</li>
+                        <li>O lado oposto ao ângulo reto é chamado hipotenusa (c)</li>
+                        <li>Os outros dois lados são chamados catetos (a e b)</li>
+                        <li>Obedece ao Teorema de Pitágoras: a² + b² = c²</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header-info">
+                        <span class="card-number">06</span>
+                        <span class="card-badge bg-orange">um &gt; 90°</span>
+                    </div>
+                    <div class="vector-container">
+                        <svg class="svg-triangle" viewBox="0 0 100 100">
+                            <polygon points="20,50 50,75 90,75" fill="none" stroke="#3C352D" stroke-width="1.3"/>
+                            <text x="44" y="70" font-size="5.5" font-family="sans-serif" fill="#3C352D">90°</text>
+                            <circle cx="48" cy="71" r="0.5" fill="#3C352D"/>
+                        </svg>
+                    </div>
+                    <h4>Triângulo Obtusângulo</h4>
+                    <ul class="card-list">
+                        <li>Possui exatamente um ângulo obtuso (maior que 90°)</li>
+                        <li>Os outros dois ângulos são necessariamente agudos</li>
+                        <li>O ortocentro fica no exterior do triângulo</li>
+                        <li>O circuncentro fica no exterior do triângulo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="formulas" class="section-divider content-container">
+            <span class="section-tag">SEÇÃO 03</span>
+            <h2 class="main-title">Fórmulas Básicas</h2>
+            <p class="main-subtitle">As duas fórmulas fundamentais para qualquer triângulo são a do perímetro e a da área.<br>Existem ainda variações para casos especiais como o triângulo equilátero.</p>
+
+            <div class="cards-grid">
+                <div class="card active-card">
+                    <span class="card-category">PERÍMETRO — CASO GERAL</span>
+                    <div class="formula-box">P = a + b + c</div>
+                    <p class="card-text">O perímetro é a soma dos comprimentos dos três lados. Para um triângulo com lados a, b e c, basta somar os três valores.</p>
+                    <p class="card-example">Exemplo: a=3, b=4, c=5 → P = 12 cm</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-category">ÁREA — BASE × ALTURA</span>
+                    <div class="formula-box">A = (b × h) / 2</div>
+                    <p class="card-text">A área é metade do produto da base pela altura relativa a essa base. A altura h deve ser perpendicular à base b escolhida.</p>
+                    <p class="card-example">Exemplo: b=6, h=4 → A = (6×4)/2 = 12 cm²</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-category">FÓRMULA DE HERON</span>
+                    <div class="formula-box-large">A = √[s(s-a)(s-b)(s-c)]</div>
+                    <p class="card-text">Permite calcular a área conhecendo apenas os três lados. Onde s = (a+b+c)/2 é o semiperímetro do triângulo.</p>
+                    <p class="card-example">Exemplo: a=3, b=4, c=5 → s=6 → A=6 cm²</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-category">EQUILÁTERO — ÁREA</span>
+                    <div class="formula-box">A = (√3 / 4) × a²</div>
+                    <p class="card-text">Fórmula simplificada para o triângulo equilátero, onde todos os lados têm medida a. Deriva diretamente da fórmula geral.</p>
+                    <p class="card-example">Exemplo: a=4 → A = (√3/4)×16 ≈ 6,93 cm²</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-category">EQUILÁTERO — PERÍMETRO</span>
+                    <div class="formula-box">P = 3a</div>
+                    <p class="card-text">Como os três lados do triângulo equilátero são iguais, o perímetro é simplesmente o triplo da medida de um lado.</p>
+                    <p class="card-example">Exemplo: a=5 → P = 15 cm</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-category">RETÂNGULO — HIPOTENUSA</span>
+                    <div class="formula-box">c = √(a² + b²)</div>
+                    <p class="card-text">No triângulo retângulo, a hipotenusa c pode ser calculada a partir dos catetos a e b pelo Teorema de Pitágoras.</p>
+                    <p class="card-example">Exemplo: a=3, b=4 → c = √(9+16) = 5</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pitagoras" class="section-divider content-container">
+            <span class="section-tag">SEÇÃO 04</span>
+            <h2 class="main-title">Teorema de Pitágoras</h2>
+            <p class="main-subtitle">Uma das relações mais célebres da matemática, aplicável exclusivamente a triângulos retângulos.</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <span class="card-category">Relação Métrica</span>
+                    <div class="formula-box">a² + b² = c²</div>
+                    <p class="card-text">Em qualquer triângulo retângulo, a soma dos quadrados das medidas dos catetos é igual ao quadrado da medida da hipotenusa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="curiosidades" class="section-divider content-container">
+            <span class="section-tag">SEÇÃO 05</span>
+            <h2 class="main-title">Curiosidades</h2>
+            <p class="main-subtitle">Propriedades impressionantes e aplicações dos triângulos na história e na engenharia.</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <h4>Rigidez Estrutural</h4>
+                    <p class="card-text">O triângulo é a única forma poligonal que não se deforma quando forças são aplicadas em seus vértices. Por isso é amplamente usado em pontes e telhados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer-layout section-divider content-container">
+            <div class="layout-grid">
+                <div class="footer-about">
+                    <h3 class="footer-section-title">SOBRE ESTE MATERIAL</h3>
+                    <p>Material didático digital desenvolvido para estudantes de matemática do ensino fundamental e médio. Consulte, estude e tire dúvidas.</p>
+                </div>
+
+                <div class="footer-sections">
+                    <h3 class="footer-section-title">SEÇÕES</h3>
+                    <ul class="footer-list">
+                        <li><span>01</span> · Classificação por Lados</li>
+                        <li><span>02</span> · Classificação por Ângulos</li>
+                        <li><span>03</span> · Fórmulas Básicas</li>
+                        <li><span>04</span> · Teorema de Pitágoras</li>
+                        <li><span>05</span> · Curiosidades</li>
+                    </ul>
+                </div>
+
+                <div class="footer-feedback">
+                    <h3 class="footer-section-title">FORMULÁRIO DE FEEDBACK</h3>
+                    <form class="feedback-form" action="#" method="POST">
+                        <div class="form-row">
+                            <input type="text" placeholder="Seu nome" required>
+                            <input type="email" placeholder="E-mail (opcional)">
+                        </div>
+                        <select required>
+                            <option value="" disabled selected>Como você avalia este material?</option>
+                            <option value="excelente">Excelente</option>
+                            <option value="bom">Bom</option>
+                            <option value="regular">Regular</option>
+                            <option value="ruim">Ruim</option>
+                        </select>
+                        <textarea placeholder="Deixe seu comentário ou sugestão..."></textarea>
+                        <button type="submit">Enviar Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2025 Enciclopédia de Triângulos · Material Didático Digital</p>
+            <p class="footer-right">Geometria Plana · Matemática</p>
+        </div>
+    </footer>
+
+    <button class="help-btn">?</button>
+
+</body>
+</html>
